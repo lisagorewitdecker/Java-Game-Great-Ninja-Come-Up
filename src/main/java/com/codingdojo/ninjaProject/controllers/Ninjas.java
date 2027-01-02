@@ -98,6 +98,13 @@ public class Ninjas {
 		return "redirect:/homePage";
 }
 
+@GetMapping("/garden/{id}")
+	public String garden(@PathVariable("id") Long id, Model model){
+		Ninja ninja = ninjaService.getOneNinja(id);
+		model.addAttribute("ninja", ninja);
+		return "garden.jsp";
+}
+
 @GetMapping("/world/{id}")
 	public String worldOne(@PathVariable("id") Long id, Model model){
 	

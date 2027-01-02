@@ -37,6 +37,8 @@ public class Ninja {
 	
 	private int gold = 0;
 	private int silver = 0;
+	private int health = 100;
+	private int wisdom = 0;
 	
 	public Ninja() {}
 	
@@ -98,6 +100,22 @@ public class Ninja {
 
 	public void setSilver(int silver) {
 		this.silver = silver;
+	}
+
+	public int getHealth() {
+		return health;
+	}
+
+	public void setHealth(int health) {
+		this.health = health;
+	}
+
+	public int getWisdom() {
+		return wisdom;
+	}
+
+	public void setWisdom(int wisdom) {
+		this.wisdom = wisdom;
 	}
 //////////////////
 ///////////
